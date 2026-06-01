@@ -7,7 +7,7 @@ from .models import PointsLedger
 
 WINNER_POINTS      = 20
 PARTICIPANT_POINTS = 10
-SIDEQUEST_POINTS   = 50
+SIDEQUEST_POINTS   = 20
 
 
 # ── Helpers ───────────────────────────────────────────────────────────────────

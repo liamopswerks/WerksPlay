@@ -20,7 +20,7 @@ class SideQuest(models.Model):
     proof_image   = models.ImageField(upload_to="sidequests/proofs/", null=True, blank=True)
     notes         = models.TextField(blank=True)
     status        = models.CharField(max_length=30, choices=STATUS_CHOICES, default="Pending")
-    points        = models.PositiveIntegerField(default=50)
+    points        = models.PositiveIntegerField(default=20)
 
     # Completion proof — uploaded by the player/public when submitting for completion
     completion_proof_image = models.ImageField(upload_to="sidequests/completion_proofs/", null=True, blank=True)
