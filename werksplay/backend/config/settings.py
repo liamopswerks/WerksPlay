@@ -32,6 +32,7 @@ LOCAL_APPS = [
     "apps.leaderboard",
     "apps.comments",
     "apps.notifications",
+    "apps.tournaments",
 ]
 
 INSTALLED_APPS = DJANGO_APPS + THIRD_PARTY_APPS + LOCAL_APPS
@@ -126,6 +127,8 @@ REST_FRAMEWORK = {
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "http://localhost:5177",
+    "http://127.0.0.1:5177",
 ]
 CORS_ALLOW_CREDENTIALS = True
 
@@ -134,6 +137,8 @@ CORS_ALLOW_CREDENTIALS = True
 CSRF_TRUSTED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "http://localhost:5177",
+    "http://127.0.0.1:5177",
 ]
 # Must be False so the JS axios interceptor can read the cookie value.
 CSRF_COOKIE_HTTPONLY = False

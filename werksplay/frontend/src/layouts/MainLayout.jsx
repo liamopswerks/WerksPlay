@@ -2,11 +2,12 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useState } from "react";
 
 const NAV_LINKS = [
-  { to: "/",            label: "Home" },
-  { to: "/leaderboard", label: "Leaderboard" },
-  { to: "/players",     label: "Players" },
-  { to: "/matches",     label: "Matches" },
-  { to: "/sidequests",  label: "Side Quests" },
+  { to: "/",              label: "Home" },
+  { to: "/leaderboard",  label: "Leaderboard" },
+  { to: "/players",      label: "Players" },
+  { to: "/matches",      label: "Matches" },
+  { to: "/sidequests",   label: "Side Quests" },
+  { to: "/tournaments",  label: "Tournaments" },
 ];
 
 export default function MainLayout({ children }) {

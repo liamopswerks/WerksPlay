@@ -5,9 +5,9 @@ from apps.players.models import Player
 from apps.games.models import Game
 import pytz
 
-WEEKLY_MATCH_LIMIT     = 5
-WEEKLY_VS_SAME_PLAYER  = 2
-WEEKLY_SAME_GAME_LIMIT = 2
+WEEKLY_MATCH_LIMIT     = 10
+WEEKLY_VS_SAME_PLAYER  = 3
+WEEKLY_SAME_GAME_LIMIT = 3
 
 MANILA_TZ = pytz.timezone("Asia/Manila")
 

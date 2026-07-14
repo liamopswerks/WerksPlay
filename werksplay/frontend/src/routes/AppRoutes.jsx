@@ -13,8 +13,13 @@ import SubmitMatch      from "../pages/SubmitMatch";
 import SideQuests       from "../pages/SideQuests";
 import SideQuestDetail  from "../pages/SideQuestDetail";
 import SubmitSideQuest  from "../pages/SubmitSideQuest";
-import AdminLogin       from "../pages/AdminLogin";
-import AdminDashboard   from "../pages/AdminDashboard";
+import Tournaments           from "../pages/Tournaments";
+import TournamentDetail      from "../pages/TournamentDetail";
+import TournamentRegister    from "../pages/TournamentRegister";
+import AdminTournaments      from "../pages/AdminTournaments";
+import AdminTournamentDetail from "../pages/AdminTournamentDetail";
+import AdminLogin            from "../pages/AdminLogin";
+import AdminDashboard        from "../pages/AdminDashboard";
 import AdminMatches     from "../pages/AdminMatches";
 import AdminSideQuests  from "../pages/AdminSideQuests";
 import AdminPlayers     from "../pages/AdminPlayers";
@@ -47,6 +52,9 @@ export default function AppRoutes() {
       <Route path="/sidequests"        element={<Public><SideQuests /></Public>} />
       <Route path="/sidequests/:id"    element={<Public><SideQuestDetail /></Public>} />
       <Route path="/submit-sidequest"  element={<Public><SubmitSideQuest /></Public>} />
+      <Route path="/tournaments"            element={<Public><Tournaments /></Public>} />
+      <Route path="/tournaments/:id"        element={<Public><TournamentDetail /></Public>} />
+      <Route path="/tournaments/:id/register" element={<Public><TournamentRegister /></Public>} />
 
       {/* ── Admin (login is public, everything else is protected) ── */}
       <Route path="/admin/login"       element={<AdminLogin />} />
@@ -55,6 +63,8 @@ export default function AppRoutes() {
       <Route path="/admin/sidequests"  element={<AdminPage><AdminSideQuests /></AdminPage>} />
       <Route path="/admin/games"       element={<AdminPage><AdminGames /></AdminPage>} />
       <Route path="/players/manage"    element={<AdminPage><AdminPlayers /></AdminPage>} />
+      <Route path="/admin/tournaments"        element={<AdminPage><AdminTournaments /></AdminPage>} />
+      <Route path="/admin/tournaments/:id"    element={<AdminPage><AdminTournamentDetail /></AdminPage>} />
     </Routes>
   );
 }

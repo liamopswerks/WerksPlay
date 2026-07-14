@@ -2,11 +2,12 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useAuth } from "../auth/AuthContext";
 
 const ADMIN_LINKS = [
-  { to: "/admin",             label: "Dashboard",   icon: "📊" },
-  { to: "/admin/matches",     label: "Matches",     icon: "🎮" },
-  { to: "/admin/sidequests",  label: "Side Quests", icon: "⚔️" },
-  { to: "/admin/games",       label: "Games",       icon: "🕹️" },
-  { to: "/players/manage",    label: "Players",     icon: "👥" },
+  { to: "/admin",                label: "Dashboard",   icon: "📊" },
+  { to: "/admin/matches",        label: "Matches",     icon: "🎮" },
+  { to: "/admin/sidequests",     label: "Side Quests", icon: "⚔️" },
+  { to: "/admin/games",          label: "Games",       icon: "🕹️" },
+  { to: "/admin/tournaments",    label: "Tournaments", icon: "🏆" },
+  { to: "/players/manage",       label: "Players",     icon: "👥" },
 ];
 
 export default function AdminLayout({ children }) {
